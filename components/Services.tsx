@@ -12,6 +12,7 @@ const services = [
       "2 hr preparation session",
       "6 hr medicine journey (2 hr for 5-MeO-DMT)",
       "2 hr integration session",
+      "Lumenate Nova light session for first-timers",
     ],
   },
   {

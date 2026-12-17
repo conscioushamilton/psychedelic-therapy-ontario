@@ -20,8 +20,8 @@ export default function Newsletter() {
     const callbackName = `mc_cb_${Date.now()}`;
     const url = `${MC_BASE}&${params.toString()}&c=${callbackName}`;
 
-    (window as Record<string, unknown>)[callbackName] = (res: { result: string; msg: string }) => {
-      delete (window as Record<string, unknown>)[callbackName];
+    (window as unknown as Record<string, unknown>)[callbackName] = (res: { result: string; msg: string }) => {
+      delete (window as unknown as Record<string, unknown>)[callbackName];
       if (res.result === "success") {
         setStatus("success");
         formRef.current?.reset();
