@@ -7,6 +7,7 @@ const links: { label: string; href: string; external?: boolean }[] = [
   { label: "Services", href: "#services" },
   { label: "Approach", href: "#approach" },
   { label: "Contact", href: "#contact" },
+  { label: "Nova Mask", href: "/nova" },
   { label: "Resources", href: "/resources" },
 ];
 
