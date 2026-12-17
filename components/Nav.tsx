@@ -7,8 +7,13 @@ const links: { label: string; href: string; external?: boolean }[] = [
   { label: "Services", href: "#services" },
   { label: "Approach", href: "#approach" },
   { label: "Contact", href: "#contact" },
-  { label: "Nova Mask", href: "/nova" },
+  { label: "Preparation", href: "#preparation" },
   { label: "Resources", href: "/resources" },
+];
+
+const preparation = [
+  { label: "Lumenate Nova", href: "/nova" },
+  { label: "Breathwork", href: "/breathwork" },
 ];
 
 export default function Nav() {
@@ -35,7 +40,32 @@ export default function Nav() {
 
         {/* Desktop links */}
         <ul className="hidden md:flex items-center gap-8">
-          {links.map((l) => (
+          {links.map((l) =>
+            l.label === "Preparation" ? (
+            <li key={l.href} className="relative group">
+              <button
+                type="button"
+                className="font-body text-sm text-mist hover:text-star group-hover:text-star group-focus-within:text-star transition-colors tracking-wide inline-flex items-center gap-1"
+                aria-haspopup="true"
+              >
+                Preparation <span className="text-[10px]">▾</span>
+              </button>
+              <div className="absolute left-1/2 -translate-x-1/2 top-full pt-3 hidden group-hover:block group-focus-within:block">
+                <ul className="nav-blur border border-lavender/15 rounded-xl py-2 min-w-44 shadow-lg">
+                  {preparation.map((p) => (
+                    <li key={p.href}>
+                      <a
+                        href={p.href}
+                        className="block px-4 py-2 font-body text-sm text-mist hover:text-star hover:bg-lavender/10 transition-colors whitespace-nowrap"
+                      >
+                        {p.label}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </li>
+            ) : (
             <li key={l.href}>
               <a
                 href={l.href}
@@ -45,7 +75,8 @@ export default function Nav() {
                 {l.label}
               </a>
             </li>
-          ))}
+            )
+          )}
         </ul>
 
         {/* CTA */}
@@ -71,7 +102,22 @@ export default function Nav() {
       {/* Mobile menu */}
       {open && (
         <div className="md:hidden nav-blur border-t border-lavender/10 px-6 py-4 flex flex-col gap-4">
-          {links.map((l) => (
+          {links.map((l) =>
+            l.label === "Preparation" ? (
+            <div key={l.href} className="flex flex-col gap-3">
+              <span className="text-star/80 text-sm tracking-wide">Preparation</span>
+              {preparation.map((p) => (
+                <a
+                  key={p.href}
+                  href={p.href}
+                  onClick={() => setOpen(false)}
+                  className="pl-4 border-l border-lavender/20 text-mist hover:text-star text-sm tracking-wide transition-colors"
+                >
+                  {p.label}
+                </a>
+              ))}
+            </div>
+            ) : (
             <a
               key={l.href}
               href={l.href}
@@ -81,7 +127,8 @@ export default function Nav() {
             >
               {l.label}
             </a>
-          ))}
+            )
+          )}
           <a
             href="#contact"
             onClick={() => setOpen(false)}
