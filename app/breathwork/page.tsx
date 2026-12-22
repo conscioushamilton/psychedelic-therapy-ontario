@@ -87,6 +87,21 @@ export default function BreathworkPage() {
               </p>
             </div>
 
+            {/* Co-facilitation & receipts */}
+            <div className="glass-gold p-8">
+              <h2 className="font-display text-3xl text-gold mb-4">Two Guides, One Session</h2>
+              <p className="font-body text-mist leading-relaxed mb-4">
+                I pair up with Arijana Palme, a certified conscious connected breathwork
+                facilitator, to offer this experience. Arijana brings specialised training in
+                guiding the breath; I bring the psychotherapy container — so you are supported
+                both in the body and in whatever comes up emotionally.
+              </p>
+              <p className="font-body text-mist leading-relaxed">
+                Because breathwork is integrated as part of psychotherapy, I can provide a
+                psychotherapy receipt for your session.
+              </p>
+            </div>
+
             {/* How it works */}
             <div>
               <h2 className="font-display text-3xl text-teal mb-6 text-center">How the Breath Creates an Altered State</h2>
@@ -154,8 +169,12 @@ export default function BreathworkPage() {
                 $175 <span className="text-xl text-mist">/ 60 min</span>
               </p>
               <p className="font-body text-sm text-mist leading-relaxed mt-4 max-w-xl mx-auto">
-                One-on-one guided breathwork, including intention-setting and integration.
-                Book it on its own, or as extra preparation before your medicine journey.
+                One-on-one guided breathwork, co-facilitated with certified breathwork
+                facilitator Arijana Palme and including intention-setting and integration. Book it on its own,
+                or as extra preparation before your medicine journey.
+              </p>
+              <p className="font-body text-xs text-gold/80 mt-3">
+                Psychotherapy receipts available.
               </p>
             </div>
 
