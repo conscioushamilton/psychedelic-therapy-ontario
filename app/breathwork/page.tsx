@@ -5,7 +5,7 @@ import Footer from "@/components/Footer";
 export const metadata: Metadata = {
   title: "Breathwork Journey Preparation | Psychedelic Therapy Ontario",
   description:
-    "Conscious connected breathwork in Hamilton, Ontario — a substance-free way to reach an altered state and prepare for a psychedelic journey. $175 per 60-minute session.",
+    "Conscious connected breathwork in Hamilton, Ontario — a substance-free way to reach an altered state and prepare for a psychedelic journey. $250 per 90-minute session.",
 };
 
 const howItWorks = [
@@ -43,10 +43,10 @@ const whyPrepare = [
 ];
 
 const sessionFlow = [
-  { time: "10 min", label: "Arrival & Intention", body: "Check-in, safety screening, and setting an intention for the session." },
-  { time: "30 min", label: "Connected Breathing", body: "Guided continuous breathing with an evocative music journey, at a pace you can adjust." },
+  { time: "15 min", label: "Arrival & Intention", body: "Check-in, safety screening, and setting an intention for the session." },
+  { time: "40–60 min", label: "Connected Breathing", body: "Guided continuous breathing with an evocative music journey, at a pace you can adjust." },
   { time: "10 min", label: "Rest", body: "Return to natural breath and let the experience settle in stillness." },
-  { time: "10 min", label: "Integration", body: "Share what came up and connect it to your upcoming journey." },
+  { time: "15 min", label: "Integration", body: "Share what came up and connect it to your upcoming journey." },
 ];
 
 export default function BreathworkPage() {
@@ -84,6 +84,20 @@ export default function BreathworkPage() {
                 It is the shared foundation of several well-known approaches, including Rebirthing
                 and Holotropic Breathwork. In our sessions we draw on this tradition in a gentle,
                 trauma-informed way, always guided by your pace and your body.
+              </p>
+            </div>
+
+            {/* Co-facilitation & receipts */}
+            <div className="glass-gold p-8">
+              <h2 className="font-display text-3xl text-gold mb-4">Two Guides, One Session</h2>
+              <p className="font-body text-mist leading-relaxed mb-4">
+                I pair up with certified breathwork facilitators to offer this experience. They
+                bring specialised training in guiding the breath; I bring the psychotherapy container — so you are supported
+                both in the body and in whatever comes up emotionally.
+              </p>
+              <p className="font-body text-mist leading-relaxed">
+                Because breathwork is integrated as part of psychotherapy, I can provide a
+                psychotherapy receipt for your session.
               </p>
             </div>
 
@@ -151,11 +165,16 @@ export default function BreathworkPage() {
             <div className="glass-gold p-8 text-center">
               <p className="section-label mb-3">Individual Session</p>
               <p className="font-display text-5xl text-gold font-light mb-1">
-                $175 <span className="text-xl text-mist">/ 60 min</span>
+                $250 <span className="text-xl text-mist">/ 90 min</span>
               </p>
               <p className="font-body text-sm text-mist leading-relaxed mt-4 max-w-xl mx-auto">
-                One-on-one guided breathwork, including intention-setting and integration.
-                Book it on its own, or as extra preparation before your medicine journey.
+                One-on-one guided breathwork, co-facilitated with a certified breathwork
+                facilitator. Each session includes intention-setting, about 40–60 minutes of
+                guided breathing, rest, and integration. Book it on its own, or as extra
+                preparation before your medicine journey.
+              </p>
+              <p className="font-body text-xs text-gold/80 mt-3">
+                Psychotherapy receipts available.
               </p>
             </div>
 

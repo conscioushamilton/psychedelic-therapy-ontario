@@ -133,6 +133,10 @@ export default function NovaPage() {
                   </p>
                 </div>
               </div>
+              <p className="font-body text-sm text-mist text-center mt-6">
+                Nova sessions are integrated as part of psychotherapy, so I can provide a
+                psychotherapy receipt.
+              </p>
             </div>
 
             {/* Safety */}
