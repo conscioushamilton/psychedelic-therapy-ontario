@@ -37,12 +37,12 @@ const services = [
     title: "Cannabis-Assisted Therapy",
     substances: "Cannabis · Legal in Ontario",
     description:
-      "A guided, intentional journey with a legal plant medicine, held in the same careful container of screening, preparation, and integration as all of my work.",
+      "A guided, intentional journey with a legal plant medicine, held in the same careful container of preparation and integration as all of my work.",
     details: [
-      "1 hr screening & intake",
-      "2 hr preparation session",
+      "Preparation session",
       "2.5–3 hr guided journey",
-      "2 hr integration session",
+      "Integration session",
+      "Individual $500–$800 · Group $250–$400",
       "Online or in person",
       "Psychotherapy receipts available",
     ],

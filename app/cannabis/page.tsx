@@ -36,16 +36,19 @@ const whoFor = [
 ];
 
 const journey = [
-  { time: "1 hr", label: "Screening & Intake", body: "A detailed health and mental-health screening to make sure this work is a safe fit for you." },
-  { time: "2 hr", label: "Preparation", body: "Clarifying your intention, practising grounding and breath, and planning dose, setting and music together." },
-  { time: "2.5–3 hr", label: "Journey Session", body: "Arrival and intention, then lying down with eyeshades and music for the journey itself, and a gentle closing. I stay with you throughout." },
-  { time: "2 hr", label: "Integration", body: "Making sense of what came up and turning insight into concrete, lasting change." },
+  { time: "Session 1", label: "Preparation", body: "Health and mental-health screening, clarifying your intention, practising grounding and breath, and planning dose, setting and music together." },
+  { time: "Session 2 · 2.5–3 hr", label: "Journey Session", body: "Arrival and intention, then lying down with eyeshades and music for the journey itself, and a gentle closing. I stay with you throughout." },
+  { time: "Session 3", label: "Integration", body: "Making sense of what came up and turning insight into concrete, lasting change." },
 ];
 
 const formats = [
   {
     title: "In Person",
     body: "Sessions in a calm, private space in Hamilton, set up for comfort with a mat, blankets, eyeshades and a curated music journey.",
+  },
+  {
+    title: "Small Group",
+    body: "Journey alongside a small group in a shared, held space, with the same preparation and integration. Ask about upcoming group dates.",
   },
   {
     title: "Online",
@@ -125,7 +128,7 @@ export default function CannabisPage() {
             {/* Journey structure */}
             <div>
               <h2 className="font-display text-3xl text-gold mb-6 text-center">Your Journey, Step by Step</h2>
-              <div className="grid sm:grid-cols-2 md:grid-cols-4 gap-4">
+              <div className="grid md:grid-cols-3 gap-4">
                 {journey.map((s) => (
                   <div key={s.label} className="glass p-6 border border-gold/20">
                     <p className="section-label mb-2">{s.time}</p>
@@ -138,8 +141,8 @@ export default function CannabisPage() {
 
             {/* Online & in person */}
             <div>
-              <h2 className="font-display text-3xl text-lavender mb-6 text-center">Online or In Person</h2>
-              <div className="grid md:grid-cols-2 gap-6">
+              <h2 className="font-display text-3xl text-lavender mb-6 text-center">In Person, Group or Online</h2>
+              <div className="grid md:grid-cols-3 gap-6">
                 {formats.map((f) => (
                   <div key={f.title} className="glass p-7 border border-lavender/20">
                     <h3 className="font-display text-2xl text-lavender mb-2">{f.title}</h3>
@@ -147,6 +150,28 @@ export default function CannabisPage() {
                   </div>
                 ))}
               </div>
+            </div>
+
+            {/* Pricing */}
+            <div className="glass-gold p-8 text-center">
+              <p className="section-label mb-3">The Whole Process</p>
+              <p className="font-body text-sm text-mist leading-relaxed max-w-xl mx-auto mb-8">
+                One preparation session, one 2.5–3 hour journey, and one integration session.
+              </p>
+              <div className="grid sm:grid-cols-2 gap-6 max-w-2xl mx-auto">
+                <div>
+                  <p className="section-label mb-2">Individual</p>
+                  <p className="font-display text-5xl text-gold font-light">$500–$800</p>
+                </div>
+                <div>
+                  <p className="section-label mb-2">Group</p>
+                  <p className="font-display text-5xl text-gold font-light">$250–$400</p>
+                  <p className="font-body text-xs text-mist mt-1">per person</p>
+                </div>
+              </div>
+              <p className="font-body text-xs text-gold/80 mt-6">
+                Psychotherapy receipts available.
+              </p>
             </div>
 
             {/* How sessions work */}
