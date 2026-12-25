@@ -44,6 +44,7 @@ const services = [
       "2.5–3 hr guided journey",
       "2 hr integration session",
       "Online or in person",
+      "Psychotherapy receipts available",
     ],
     href: "/cannabis",
   },

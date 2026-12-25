@@ -56,6 +56,7 @@ const formats = [
 const howItWorks = [
   "You bring your own cannabis, bought legally from an authorized Ontario retailer. I do not sell, supply, or provide cannabis.",
   "We plan the type and amount of cannabis carefully together in preparation, starting low and going slow — especially if you are new to higher doses.",
+  "Because cannabis-assisted work is integrated as part of psychotherapy, I can provide a psychotherapy receipt for your sessions.",
   "You remain in charge of your experience. The journey is self-directed; I offer presence, grounding, and support if things get intense.",
   "Effects can linger for several hours. Please don't drive for the rest of the day — for in-person sessions, arrange a ride home in advance.",
 ];
@@ -200,8 +201,11 @@ export default function CannabisPage() {
 
             {/* CTA */}
             <div className="text-center pt-4">
-              <p className="font-body text-sm text-mist mb-5">
+              <p className="font-body text-sm text-mist mb-2">
                 Book a free consult to talk through whether a cannabis journey is right for you.
+              </p>
+              <p className="font-body text-xs text-gold/80 mb-5">
+                Psychotherapy receipts available.
               </p>
               <a
                 href="/#contact"
