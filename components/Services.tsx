@@ -31,6 +31,24 @@ const services = [
     ],
   },
   {
+    icon: "❋",
+    color: "text-gold",
+    border: "border-gold/20",
+    title: "Cannabis-Assisted Therapy",
+    substances: "Cannabis · Legal in Ontario",
+    description:
+      "A guided, intentional journey with a legal plant medicine, held in the same careful container of screening, preparation, and integration as all of my work.",
+    details: [
+      "1 hr screening & intake",
+      "2 hr preparation session",
+      "2.5–3 hr guided journey",
+      "2 hr integration session",
+      "Online or in person",
+      "Psychotherapy receipts available",
+    ],
+    href: "/cannabis",
+  },
+  {
     icon: "⊹",
     color: "text-teal",
     border: "border-teal/20",
@@ -83,6 +101,14 @@ export default function Services() {
                   </li>
                 ))}
               </ul>
+              {s.href && (
+                <a
+                  href={s.href}
+                  className={`inline-block mt-6 text-sm ${s.color} underline underline-offset-4 hover:opacity-80 transition-opacity`}
+                >
+                  Learn more →
+                </a>
+              )}
             </div>
           ))}
         </div>

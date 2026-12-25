@@ -5,6 +5,7 @@ const links: { label: string; href: string; external?: boolean }[] = [
   { label: "About", href: "#about" },
   { label: "How I Work", href: "#how-i-work" },
   { label: "Services", href: "#services" },
+  { label: "Cannabis", href: "/cannabis" },
   { label: "Approach", href: "#approach" },
   { label: "Contact", href: "#contact" },
   { label: "Preparation", href: "#preparation" },
@@ -32,14 +33,14 @@ export default function Nav() {
         scrolled ? "nav-blur" : "bg-transparent"
       }`}
     >
-      <nav className="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+      <nav className="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between gap-6">
         {/* Logo */}
-        <a href="/" className="font-display text-xl font-medium tracking-wide text-star hover:text-gold transition-colors">
+        <a href="/" className="font-display text-xl font-medium tracking-wide text-star hover:text-gold transition-colors whitespace-nowrap shrink-0">
           Psychedelic Therapy <span className="text-gold">Ontario</span>
         </a>
 
         {/* Desktop links */}
-        <ul className="hidden md:flex items-center gap-8">
+        <ul className="hidden xl:flex items-center gap-6">
           {links.map((l) =>
             l.label === "Preparation" ? (
             <li key={l.href} className="relative group">
@@ -70,7 +71,7 @@ export default function Nav() {
               <a
                 href={l.href}
                 {...(l.external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
-                className="font-body text-sm text-mist hover:text-star transition-colors tracking-wide"
+                className="font-body text-sm text-mist hover:text-star transition-colors tracking-wide whitespace-nowrap"
               >
                 {l.label}
               </a>
@@ -82,7 +83,7 @@ export default function Nav() {
         {/* CTA */}
         <a
           href="#contact"
-          className="hidden md:inline-flex items-center gap-2 px-5 py-2 rounded-full border border-gold/40 text-gold text-sm font-medium hover:bg-gold/10 transition-all btn-glow"
+          className="hidden xl:inline-flex shrink-0 items-center gap-2 px-5 py-2 whitespace-nowrap rounded-full border border-gold/40 text-gold text-sm font-medium hover:bg-gold/10 transition-all btn-glow"
         >
           Free Consult
         </a>
@@ -90,7 +91,7 @@ export default function Nav() {
         {/* Mobile hamburger */}
         <button
           onClick={() => setOpen(!open)}
-          className="md:hidden flex flex-col gap-1.5 p-2"
+          className="xl:hidden flex flex-col gap-1.5 p-2"
           aria-label="Toggle menu"
         >
           <span className={`block w-5 h-0.5 bg-star transition-all ${open ? "rotate-45 translate-y-2" : ""}`} />
@@ -101,7 +102,7 @@ export default function Nav() {
 
       {/* Mobile menu */}
       {open && (
-        <div className="md:hidden nav-blur border-t border-lavender/10 px-6 py-4 flex flex-col gap-4">
+        <div className="xl:hidden nav-blur border-t border-lavender/10 px-6 py-4 flex flex-col gap-4">
           {links.map((l) =>
             l.label === "Preparation" ? (
             <div key={l.href} className="flex flex-col gap-3">
