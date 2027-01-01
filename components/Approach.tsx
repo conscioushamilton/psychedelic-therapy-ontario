@@ -3,8 +3,9 @@ const modalities = [
   { name: "Internal Family Systems", desc: "Compassionate work with all the parts of yourself — including those holding pain.", color: "text-rose" },
   { name: "Mindfulness & Polyvagal", desc: "Grounding practices that regulate the nervous system before and after journeys.", color: "text-teal" },
   { name: "Cognitive Behavioural", desc: "Practical tools for reframing and integrating insights into everyday life.", color: "text-gold" },
-  { name: "Spiritually Integrated", desc: "Honouring the mystical dimensions of psychedelic experience without dogma.", color: "text-lavender" },
+  { name: "Spiritually Integrated", desc: "Integrates spiritual teachings from Yoga, Tantra, Buddhism, Jesus, New Age, Depth/Jungian Psychology, Transpersonal Psychology, Somatics, contemplative practices, and direct experience of expanded states of consciousness.", color: "text-lavender" },
   { name: "Perinatal Trauma Work", desc: "Gently resolving early, pre-verbal layers of trauma that shape present experience.", color: "text-rose" },
+  { name: "Health Behaviours", desc: "Integrating sleep, diet and exercise, so the changes from your journey are supported by the body and everyday life.", color: "text-teal" },
 ];
 
 export default function Approach() {
