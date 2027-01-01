@@ -107,16 +107,6 @@ export default function ResourcesPage() {
                   </li>
                 ))}
               </ul>
-              <div className="mt-4 pt-4 border-t border-lavender/10">
-                <a
-                  href="https://patternproject.substack.com/p/low-dose-safety"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-teal text-sm hover:text-teal-light transition-colors underline underline-offset-4"
-                >
-                  Harm Reduction Guide for Low-Dose 5-MeO-DMT Pens →
-                </a>
-              </div>
             </div>
 
             {/* Books — Practitioners */}

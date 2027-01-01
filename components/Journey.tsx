@@ -1,11 +1,11 @@
 const steps = [
   {
     num: "01",
-    title: "Screening",
+    title: "Intake",
     duration: "1 hour",
     color: "border-lavender text-lavender",
     dot: "bg-lavender",
-    desc: "We meet to assess fit, discuss your history, intentions, and any contraindications. This is a safe, confidential conversation with no pressure.",
+    desc: "We meet to see if we are a good fit and discuss your history, intentions and questions. Where medical questions come up, I'll encourage you to consult a physician. A safe, confidential conversation with no pressure.",
   },
   {
     num: "02",
@@ -17,11 +17,11 @@ const steps = [
   },
   {
     num: "03",
-    title: "The Medicine Session",
-    duration: "6 hours",
+    title: "Your Experience",
+    duration: "Outside our sessions",
     color: "border-gold text-gold",
     dot: "bg-gold",
-    desc: "You bring your substance; I provide the professional container. Music, comfort, and my full presence guide you through the experience.",
+    desc: "The experience itself happens outside our sessions. I'm not present, and I don't supply substances or advise on dosing. We plan for your safety and support together beforehand.",
   },
   {
     num: "04",
@@ -42,11 +42,10 @@ export default function Journey() {
         <div className="text-center mb-16">
           <p className="section-label mb-4">The Process</p>
           <h2 className="font-display text-5xl md:text-6xl font-light">
-            The <span className="gradient-text-gold italic">11-Hour</span> Journey
+            A <span className="gradient-text-gold italic">Complete</span> Arc
           </h2>
           <p className="mt-4 font-body text-mist max-w-xl mx-auto leading-relaxed">
-            Every individual session follows a complete arc — from first contact
-            to embodied integration. Nothing is rushed.
+            From first contact to embodied integration, nothing is rushed.
           </p>
         </div>
 

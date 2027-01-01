@@ -74,7 +74,7 @@ export default function Contact() {
 <div className="glass p-6">
               <h3 className="font-display text-xl text-teal mb-3">Newsletter</h3>
               <p className="font-body text-mist text-sm leading-relaxed">
-                Sign up to receive updates on upcoming medicine circles,
+                Sign up to receive updates on upcoming integration circles,
                 community events, and transformative retreats.
               </p>
             </div>

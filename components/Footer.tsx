@@ -12,8 +12,8 @@ export default function Footer() {
               Psychedelic Therapy <span className="text-gold">Ontario</span>
             </h3>
             <p className="font-body text-xs text-mist/50 leading-relaxed">
-              Certified psychedelic-assisted harm reduction services in Hamilton,
-              Ontario.
+              Psychedelic preparation, integration and harm reduction education
+              with a Registered Psychotherapist in Hamilton, Ontario.
             </p>
           </div>
 
@@ -35,7 +35,7 @@ export default function Footer() {
           <div>
             <h4 className="section-label mb-4">Legal Notice</h4>
             <p className="font-body text-xs text-mist/50 leading-relaxed">
-              Clients supply their own substances. This is not medical advice.
+              I do not supply, sell, recommend or help obtain substances, or advise on dosing. This is not medical advice.
             </p>
           </div>
         </div>

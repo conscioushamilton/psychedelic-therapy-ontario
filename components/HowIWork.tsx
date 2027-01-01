@@ -1,15 +1,16 @@
 const substances = [
-  "Psilocybin / 4-AcO-DMT",
+  "Psilocybin",
   "MDMA",
-  "5-MeO-DMT (vape pen only)",
   "Ketamine",
+  "5-MeO-DMT",
+  "Cannabis",
 ];
 
 const sessionSteps = [
-  { label: "Screening", duration: "1 hr" },
+  { label: "Intake", duration: "1 hr" },
   { label: "Preparation", duration: "2 hr" },
-  { label: "Tripsitting", duration: "6 hr*" },
   { label: "Integration", duration: "2 hr" },
+  { label: "Follow-up", duration: "as needed" },
 ];
 
 export default function HowIWork() {
@@ -31,9 +32,9 @@ export default function HowIWork() {
           <div className="glass p-8">
             <h3 className="font-display text-2xl text-lavender mb-4">The Legal Landscape</h3>
             <p className="font-body text-mist leading-relaxed mb-4">
-              The only legal pathway to &ldquo;psychedelic-assisted therapy&rdquo; in Canada is through
-              Section 56 exemption and clinical trials. The process can be cumbersome and costly —
-              a legal dose of MDMA, for example, can run a couple thousand dollars. If you are only
+              Legal pathways to psychedelic-assisted therapy in Canada include Health Canada approved
+              clinical trials, the Special Access Program, section 56(1) exemptions and ketamine
+              clinics. The process can be cumbersome and costly. If you are only
               interested in the legal path, please take a look at the amazing work{" "}
               <a
                 href="https://therapsil.ca"
@@ -46,31 +47,31 @@ export default function HowIWork() {
               has been doing.
             </p>
             <p className="font-body text-mist leading-relaxed">
-              At my clinic, I only provide psychedelic harm reduction — a framework where clients
-              bring in the substances they plan to use, and I can legally be present to ensure
-              safety and provide professional support.
+              My role is psychotherapy: preparation before a psychedelic experience and integration
+              after it. I don&apos;t supply, sell, recommend or help obtain substances, I don&apos;t advise on
+              dosing, and I&apos;m not present while clients are under the influence outside a legal
+              program with a medical professional on site.
             </p>
           </div>
 
           {/* Unique position */}
           <div className="glass-gold p-8">
-            <h3 className="font-display text-2xl text-gold mb-4">A Rare Service in Ontario</h3>
+            <h3 className="font-display text-2xl text-gold mb-4">Grounded in Clinical Practice</h3>
             <p className="font-body text-mist leading-relaxed mb-4">
-              I&apos;m one of the few places in Ontario — or even Canada — where you can receive
-              psychedelic harm reduction (trip sitting) from a licensed therapist. Being among
-              the earliest therapists in Ontario to practice this above ground, I had the privilege
-              of being invited to CRPO&apos;s psychedelic-assisted therapy working group in 2023–2024.
+              I led a ketamine-assisted therapy program at a Hamilton clinic from its launch in 2022,
+              and I had the privilege of being invited to CRPO&apos;s psychedelic-assisted therapy
+              working group in 2023–2024.
             </p>
             <p className="font-body text-mist leading-relaxed">
-              That said, I deeply acknowledge the many experienced practitioners and pioneers in
-              the underground world, and I am profoundly grateful for their work.
+              That said, I deeply acknowledge the many experienced practitioners and pioneers who
+              came before, and I am profoundly grateful for their work.
             </p>
           </div>
 
           {/* Substances & session */}
           <div className="grid md:grid-cols-2 gap-6">
             <div className="glass p-8">
-              <h3 className="font-display text-2xl text-rose mb-5">Medicines I Support</h3>
+              <h3 className="font-display text-2xl text-rose mb-5">Experiences I Help Integrate</h3>
               <ul className="space-y-3">
                 {substances.map((s) => (
                   <li key={s} className="flex items-center gap-3 font-body text-sm text-mist">
@@ -80,7 +81,7 @@ export default function HowIWork() {
                 ))}
               </ul>
               <p className="mt-5 font-body text-xs text-mist/50 leading-relaxed">
-                For interest in other medicines, I can refer you to other practitioners.
+                Preparation and integration for other experiences too. For medical questions, I&apos;ll encourage you to talk with a physician.
               </p>
             </div>
 
@@ -98,8 +99,7 @@ export default function HowIWork() {
                 ))}
               </div>
               <div className="mt-5 pt-5 border-t border-lavender/10 font-body text-xs text-mist/50 leading-relaxed space-y-1">
-                <p>* 5-MeO-DMT sessions are 2 hr only.</p>
-                <p>I do not provide or sell substances. All clients bring their own lab-tested medicine.</p>
+                <p>I do not supply, sell, recommend or help obtain substances, and I do not advise on dosing.</p>
               </div>
             </div>
           </div>

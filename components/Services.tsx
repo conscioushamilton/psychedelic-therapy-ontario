@@ -3,31 +3,31 @@ const services = [
     icon: "✦",
     color: "text-lavender",
     border: "border-lavender/20",
-    title: "Individual Harm Reduction",
+    title: "Individual Preparation & Integration",
     substances: "",
     description:
-      "A complete 11-hour support package tailored to your intention. Whether exploring healing, growth, or spiritual deepening — you will not be alone.",
+      "Psychotherapy before and after a psychedelic experience, tailored to your intention. Whether exploring healing, growth, or spiritual deepening — you will not be alone in making sense of it.",
     details: [
-      "1 hr screening & intake",
+      "1 hr intake",
       "2 hr preparation session",
-      "6 hr medicine journey (2 hr for 5-MeO-DMT)",
       "2 hr integration session",
-      "Lumenate Nova light session for first-timers",
+      "Follow-up integration sessions as needed",
+      "Optional Lumenate Nova light session (no substances)",
     ],
   },
   {
     icon: "◈",
     color: "text-rose",
     border: "border-rose/20",
-    title: "Couples Therapy",
-    substances: "MDMA",
+    title: "Relationship Integration",
+    substances: "Partners",
     description:
-      "Drawing on 5 years of couples therapy experience, I support partners in shared journeys that open new depths of connection, communication, and healing.",
+      "Drawing on 5 years of relationship therapy experience, I help partners prepare for and integrate experiences, opening new depths of connection, communication, and healing.",
     details: [
-      "Individual journeys completed first",
+      "Individual preparation first",
       "Joint preparation sessions",
-      "Supported shared medicine experience",
-      "Couples integration work",
+      "Joint integration sessions",
+      "Ongoing relationship work",
     ],
   },
   {
@@ -55,10 +55,10 @@ const services = [
     title: "Group & Community Circles",
     substances: "Community Integration",
     description:
-      "Medicine circles and community integration events bringing together those on the path of psychedelic healing. Sign up for the newsletter to be notified.",
+      "Community integration events bringing together those on the path of psychedelic healing. Sign up for the newsletter to be notified.",
     details: [
       "Community integration circles",
-      "Group ceremony support",
+      "Harm reduction education",
       "Peer connection & sharing",
       "Newsletter for upcoming events",
     ],
@@ -77,8 +77,8 @@ export default function Services() {
             Your <span className="gradient-text-gold italic">Journey</span> Begins Here
           </h2>
           <p className="mt-4 font-body text-mist max-w-xl mx-auto leading-relaxed">
-            Clients bring their own substances; I provide the professional container,
-            preparation, and integration support.
+            Psychotherapy to prepare for and integrate psychedelic experiences.
+            I don&apos;t supply substances or take part in dosing sessions.
           </p>
         </div>
 

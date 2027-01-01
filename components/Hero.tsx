@@ -17,19 +17,20 @@ export default function Hero() {
       {/* Content */}
       <div className="relative z-10 max-w-3xl mx-auto">
         <p className="section-label animate-fade-up delay-100">
-          Hamilton, Ontario · Licensed Therapist
+          Hamilton, Ontario · Registered Psychotherapist
         </p>
 
         <h1 className="font-display text-6xl md:text-8xl font-light leading-none mt-6 mb-2 animate-fade-up delay-200">
           <span className="gradient-text-gold">Psychedelic</span>
         </h1>
         <h1 className="font-display text-5xl md:text-7xl font-light italic leading-none mb-8 animate-fade-up delay-300">
-          <span className="text-star">Harm Reduction</span>
+          <span className="text-star">Preparation &amp; Integration</span>
         </h1>
 
         <p className="font-body text-mist text-lg md:text-xl leading-relaxed max-w-xl mx-auto animate-fade-up delay-400">
-          A safe, sacred space for psychedelic preparation, journeying, and
-          integration — guided by one of the few certified therapists in Canada.
+          A safe, grounded space to prepare for and make sense of psychedelic
+          experiences, with a Registered Psychotherapist trained in
+          psychedelic-assisted therapy.
         </p>
 
         <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4 animate-fade-up delay-500">
@@ -48,7 +49,7 @@ export default function Hero() {
         </div>
 
         <p className="mt-8 text-mist/60 text-xs tracking-widest animate-fade-up delay-700">
-          PSILOCYBIN · MDMA
+          PREPARATION · INTEGRATION · EDUCATION
         </p>
       </div>
 
