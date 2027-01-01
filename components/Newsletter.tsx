@@ -3,6 +3,8 @@ import { useState, useRef } from "react";
 
 const MC_BASE =
   "https://gmail.us2.list-manage.com/subscribe/post-json?u=e4ca010608b1fadac4152556d&id=ea6aa641a6&f_id=00ca4ce0f0";
+// Mailchimp tag "PsychOntario website" (its id in the Stone Fu Psychotherapy Corp audience), given to everyone who signs up here
+const MC_TAG_ID = "1370219";
 
 export default function Newsletter() {
   const [status, setStatus] = useState<"idle" | "loading" | "success" | "error">("idle");
@@ -16,6 +18,7 @@ export default function Newsletter() {
     const data = new FormData(e.currentTarget);
     const params = new URLSearchParams();
     data.forEach((val, key) => params.append(key, val as string));
+    params.append("tags", MC_TAG_ID);
 
     const callbackName = `mc_cb_${Date.now()}`;
     const url = `${MC_BASE}&${params.toString()}&c=${callbackName}`;
