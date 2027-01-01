@@ -30,6 +30,8 @@ export default function RootLayout({
     <html lang="en" className={`${cormorant.variable} ${inter.variable}`}>
       <body className="min-h-screen bg-void text-star antialiased">
         {children}
+        {/* Operations hub traffic counter (no cookies): https://stone-ops-hub.netlify.app */}
+        <script defer src="https://stone-ops-hub.netlify.app/t.js" data-site="psychontario" />
       </body>
     </html>
   );
