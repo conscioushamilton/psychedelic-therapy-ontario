@@ -18,9 +18,9 @@ const inter = Inter({
 export const metadata: Metadata = {
   metadataBase: new URL("https://psychontario.ca"),
   alternates: { canonical: "./" },
-  title: "Psychedelic Therapy Ontario | Harm Reduction Services",
+  title: "Psychedelic Therapy Ontario | Preparation, Journey, and Integration",
   description:
-    "Licensed psychedelic-assisted harm reduction therapy in Hamilton, Ontario. Psilocybin and MDMA support with a certified therapist.",
+    "Psychedelic preparation, journey, integration, and harm reduction education with a Registered Psychotherapist in Hamilton, Ontario. Psilocybin, MDMA, ketamine, 5-MeO-DMT.",
 };
 
 export default function RootLayout({

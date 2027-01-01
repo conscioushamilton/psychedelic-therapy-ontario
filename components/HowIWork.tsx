@@ -1,8 +1,9 @@
 const substances = [
   "Psilocybin / 4-AcO-DMT",
   "MDMA",
-  "5-MeO-DMT (vape pen only)",
+  "5-MeO-DMT (low dose vape pen)",
   "Ketamine",
+  "Cannabis",
 ];
 
 const sessionSteps = [
@@ -31,9 +32,9 @@ export default function HowIWork() {
           <div className="glass p-8">
             <h3 className="font-display text-2xl text-lavender mb-4">The Legal Landscape</h3>
             <p className="font-body text-mist leading-relaxed mb-4">
-              The only legal pathway to &ldquo;psychedelic-assisted therapy&rdquo; in Canada is through
-              Section 56 exemption and clinical trials. The process can be cumbersome and costly —
-              a legal dose of MDMA, for example, can run a couple thousand dollars. If you are only
+              Legal pathways to psychedelic-assisted therapy in Canada include Health Canada approved
+              clinical trials, the Special Access Program, section 56(1) exemptions and ketamine
+              clinics. The process can be cumbersome and costly. If you are only
               interested in the legal path, please take a look at the amazing work{" "}
               <a
                 href="https://therapsil.ca"
@@ -46,23 +47,20 @@ export default function HowIWork() {
               has been doing.
             </p>
             <p className="font-body text-mist leading-relaxed">
-              At my clinic, I only provide psychedelic harm reduction — a framework where clients
-              bring in the substances they plan to use, and I can legally be present to ensure
+              At my clinic, I provide service under the framework of psychedelic harm reduction —
+              where clients bring in the substances they plan to use, and I can legally be present to ensure
               safety and provide professional support.
             </p>
           </div>
 
           {/* Unique position */}
           <div className="glass-gold p-8">
-            <h3 className="font-display text-2xl text-gold mb-4">A Rare Service in Ontario</h3>
             <p className="font-body text-mist leading-relaxed mb-4">
-              I&apos;m one of the few places in Ontario — or even Canada — where you can receive
-              psychedelic harm reduction (trip sitting) from a licensed therapist. Being among
-              the earliest therapists in Ontario to practice this above ground, I had the privilege
+              Being among the earliest therapists in Ontario to practice this above ground, I had the privilege
               of being invited to CRPO&apos;s psychedelic-assisted therapy working group in 2023–2024.
             </p>
             <p className="font-body text-mist leading-relaxed">
-              That said, I deeply acknowledge the many experienced practitioners and pioneers in
+              I deeply acknowledge the many experienced practitioners and pioneers in
               the underground world, and I am profoundly grateful for their work.
             </p>
           </div>
@@ -79,9 +77,6 @@ export default function HowIWork() {
                   </li>
                 ))}
               </ul>
-              <p className="mt-5 font-body text-xs text-mist/50 leading-relaxed">
-                For interest in other medicines, I can refer you to other practitioners.
-              </p>
             </div>
 
             <div className="glass p-8">
@@ -102,15 +97,6 @@ export default function HowIWork() {
                 <p>I do not provide or sell substances. All clients bring their own lab-tested medicine.</p>
               </div>
             </div>
-          </div>
-
-          {/* Associates note */}
-          <div className="glass p-6 text-center">
-            <p className="font-body text-sm text-mist leading-relaxed">
-              If you wish to work with a male-female dyad or a female practitioner,
-              please visit the{" "}
-              <span className="text-lavender font-medium">Associates</span> section for referrals to my colleagues.
-            </p>
           </div>
         </div>
       </div>

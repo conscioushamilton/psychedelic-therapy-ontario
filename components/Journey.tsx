@@ -42,11 +42,10 @@ export default function Journey() {
         <div className="text-center mb-16">
           <p className="section-label mb-4">The Process</p>
           <h2 className="font-display text-5xl md:text-6xl font-light">
-            The <span className="gradient-text-gold italic">11-Hour</span> Journey
+            A <span className="gradient-text-gold italic">Complete</span> Arc
           </h2>
           <p className="mt-4 font-body text-mist max-w-xl mx-auto leading-relaxed">
-            Every individual session follows a complete arc — from first contact
-            to embodied integration. Nothing is rushed.
+            From first contact to embodied integration, nothing is rushed.
           </p>
         </div>
 

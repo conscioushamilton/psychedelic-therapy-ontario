@@ -19,10 +19,10 @@ const services = [
     icon: "◈",
     color: "text-rose",
     border: "border-rose/20",
-    title: "Couples Therapy",
+    title: "Relationship Therapy",
     substances: "MDMA",
     description:
-      "Drawing on 5 years of couples therapy experience, I support partners in shared journeys that open new depths of connection, communication, and healing.",
+      "Drawing on 5 years of relationship therapy experience, I support partners in shared journeys that open new depths of connection, sexuality, communication, and healing.",
     details: [
       "Individual journeys completed first",
       "Joint preparation sessions",

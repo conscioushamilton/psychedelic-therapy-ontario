@@ -1,9 +1,10 @@
 const credentials = [
-  "Certified Psychedelic-Assisted Therapist — Integrative Psychiatry Institute (US)",
+  "Registered Psychotherapist, College of Registered Psychotherapists of Ontario",
+  "Psychedelic-Assisted Therapy certification — Integrative Psychiatry Institute (US)",
   "150-hour curriculum with experiential training",
   "1000+ hours of harm reduction experience",
   "150+ clients supported with Psilocybin & MDMA",
-  "5 years of couples therapy background",
+  "5 years of relationship therapy background",
   "First Aid & CPR / AED certified",
 ];
 
@@ -22,13 +23,14 @@ export default function About() {
             meets the Sacred
           </h2>
           <p className="font-body text-mist leading-relaxed mb-4">
-            I am one of the few certified psychedelic-assisted therapists in Ontario —
-            offering harm reduction services grounded in both clinical training and deep
-            respect for the transformative potential of altered states.
+            I am a Registered Psychotherapist trained in psychedelic-assisted therapy,
+            offering preparation, journey, integration and harm reduction education
+            grounded in both clinical training and deep respect for the transformative
+            potential of altered states.
           </p>
           <p className="font-body text-mist leading-relaxed mb-4">
-            Based in Hamilton, I work with individuals, couples, and groups — holding
-            space for journeys with psilocybin and MDMA.
+            Based in Hamilton, I work with individuals, partners, and groups, helping
+            you prepare with care and turn what arises into lasting change.
           </p>
           <p className="font-body text-mist leading-relaxed">
             My approach is integrative, somatic, non-directive, and spiritually informed

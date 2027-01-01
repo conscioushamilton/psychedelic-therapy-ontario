@@ -12,8 +12,8 @@ export default function Footer() {
               Psychedelic Therapy <span className="text-gold">Ontario</span>
             </h3>
             <p className="font-body text-xs text-mist/50 leading-relaxed">
-              Certified psychedelic-assisted harm reduction services in Hamilton,
-              Ontario.
+              Psychedelic preparation, journey, integration and harm reduction education
+              with a Registered Psychotherapist in Hamilton, Ontario.
             </p>
           </div>
 
